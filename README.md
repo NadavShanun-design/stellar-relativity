@@ -13,6 +13,8 @@ turns the real catalog of our stellar neighbourhood into concrete, computed answ
 - 🚀 **Relativistic travel time** — cruise at a fixed fraction of *c*, or do a
   realistic **1 g flip-and-burn** with acceleration and deceleration, and see how
   much younger *you* arrive.
+- 👯 **Twin-paradox round trip** — fly to a catalog star and back, with ship and
+  Earth clocks, the reunion age gap, and the Doppler count of Earth's broadcasts.
 - 🌈 **Relativistic Doppler shift** — how a star's light blue/red-shifts at speed.
 - ✴️ **Aberration of starlight** — how the sky bunches toward your heading as you fly.
 - ⚡ **Energy cost** — the kinetic-energy price (in units of the ship's own mass) of
@@ -29,6 +31,7 @@ the published astronomical measurements in [`data/stars.json`](data/stars.json).
 pip install -e .
 stellar-relativity report "Proxima Centauri" --speed 0.9
 stellar-relativity rocket "Sirius A" --g 1.0
+stellar-relativity roundtrip "Proxima Centauri" --speed 0.9 --stay 2
 stellar-relativity table
 stellar-relativity map
 ```
