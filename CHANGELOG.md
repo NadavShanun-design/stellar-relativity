@@ -9,6 +9,10 @@ incrementally, one feature per pull request.
 - CI now tests Python 3.10, 3.12 and 3.13, and `requires-python` is `>=3.10`. Python 3.9 is end of life and the current Ubuntu runner no longer provides it.
 
 ### Added
+- Twin-paradox round trip (`roundtrip.py`) and `stellar-relativity roundtrip`:
+  Earth → catalog star → Earth with coast or flip-and-burn legs, optional stay,
+  ship/Earth times, reunion age gap, return year, Doppler factors, and Earth
+  years of broadcasts received on each leg.
 - Brightest-star catalog (`data/hyg-brightest.csv`) from HYG v4.1, CC BY-SA 4.0.
 
 ## [0.1.0]
